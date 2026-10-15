@@ -1,0 +1,383 @@
+
+* {
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+
+.wrapper {
+    width: 85%;
+    margin: auto;
+    position: relative;
+}
+
+.container {
+    width: 85%;
+    margin: 40px auto;
+}
+
+
+nav {
+    width: 100%;
+    margin: auto;
+    margin-top: 10px;
+    display: flex;
+    line-height: 80px;
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0;
+    background: #ffffff;
+    z-index: 1000;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.logo {
+    font-size: 25px;
+    margin-top: 10px;
+    font-weight: 400;
+    float: left;
+    font-family: 'Courier New', Courier, monospace;
+    color: #76C0EC;
+}
+
+.menu {
+    float: inline-end;
+    margin-left: auto;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    color: #000000;
+    font-weight: bold;
+    text-align: center;
+    padding: 0px 16px;
+    display: inline-block;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #76C0EC;
+    text-decoration: underline;
+}
+
+
+section {
+    margin: auto;
+    display: flex;
+    margin-bottom: 50px;
+    gap: 40px;
+    margin-top: 130px;
+}
+
+.kolom {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    width: 100%;
+}
+
+.kolom .deskripsi {
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    color: #76C0EC;
+}
+
+h2 {
+    font-weight: 800;
+    font-size: 36px;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    color: #76C0EC;
+    width: 56%;
+    line-height: 50px;
+    margin-bottom: 20px;
+}
+
+.kolom .tanya {
+    font-weight: bold;
+    color: #333333;
+    margin-top: 15px;
+}
+
+.kolom .jawab {
+    color: #555555;
+    margin-top: 3px;
+    margin-bottom: 10px;
+}
+
+
+.search-box {
+    margin: 20px 0 30px 0;
+    width: 100%;
+    max-width: 500px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px 20px;
+    border: 2px solid #76C0EC;
+    border-radius: 25px;
+    outline: none;
+    font-size: 14px;
+}
+
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.sidebar {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    height: fit-content;
+}
+
+.sidebar h3 {
+    color: #76C0EC;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    margin-bottom: 15px;
+    font-size: 18px;
+    border-bottom: 2px solid #76C0EC;
+    padding-bottom: 5px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li a {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    color: #333333;
+    font-weight: 600;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.sidebar ul li a:hover, .sidebar ul li a.active {
+    background-color: #76C0EC;
+    color: #ffffff;
+}
+
+
+.article-card {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    width: 485px;
+}
+
+.article-card h3 {
+    color: #333333;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.article-card p {
+    color: #555555;
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.article-card a {
+    color: #76C0EC;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.article-card a:hover {
+    text-decoration: underline;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    opacity: 1 !important; 
+    color: #000000;
+}
+
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.table-responsive {
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    overflow-x: auto;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+th {
+    background-color: #f9f9f9;
+    color: #76C0EC;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    font-size: 16px;
+}
+
+.btn-add {
+    background-color: #76C0EC;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-add:hover {
+    background-color: #5ba3d0;
+}
+
+.btn-edit {
+    background-color: #fef3c7;
+    color: #b45309;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.btn-delete {
+    background-color: #ffe4e6;
+    color: #be123c;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+.form-container {
+    background: #f9f9f9;
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 20px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.form-container h3 {
+    color: #76C0EC;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333333;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+    border-color: #76C0EC;
+    outline: none;
+}
+
+.btn-submit {
+    background-color: #76C0EC;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #5ba3d0;
+}
+
+.modal {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-content {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+}
+.Kelola-Artikel {
+    width: 1000px;
+}
