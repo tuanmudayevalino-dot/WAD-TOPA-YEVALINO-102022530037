@@ -1,11 +1,10 @@
 <?php
 
+use App\Http\Controllers\ArtikelSolusiController;
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\ArtikelController;
 
 Route::get('/', function () {
-    return redirect()->route('artikel.index');
+    return redirect()->route('artikel-solusi.index');
 });
 
-
-Route::resource('artikel', ArtikelController::class);
+Route::resource('artikel-solusi', ArtikelSolusiController::class);

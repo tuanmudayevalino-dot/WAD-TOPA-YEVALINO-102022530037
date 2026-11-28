@@ -194,7 +194,7 @@
 
     <nav class="navbar kb-navbar">
         <div class="kb-container d-flex align-items-center w-100">
-            <a class="kb-brand" href="{{ route('artikel.index') }}">Knowledge Base</a>
+            <a class="kb-brand" href="{{ route('artikel-solusi.index') }}">Knowledge Base</a>
         </div>
     </nav>
 

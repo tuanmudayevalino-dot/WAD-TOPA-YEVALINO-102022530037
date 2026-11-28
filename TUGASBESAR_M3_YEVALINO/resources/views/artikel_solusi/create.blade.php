@@ -6,7 +6,7 @@
 <div class="kb-card">
     <div class="d-flex justify-content-between align-items-center mb-3">
         <h2 class="kb-page-title">Tambah Artikel Baru</h2>
-        <a href="{{ route('artikel.index') }}" class="btn btn-kb-gray btn-sm px-3">Kembali</a>
+        <a href="{{ route('artikel-solusi.index') }}" class="btn btn-kb-gray btn-sm px-3">Kembali</a>
     </div>
 
     @if ($errors->any())
@@ -20,7 +20,7 @@
     @endif
 
     <div class="kb-form-box">
-        <form action="{{ route('artikel.store') }}" method="POST">
+        <form action="{{ route('artikel-solusi.store') }}" method="POST">
             @csrf
             <div class="mb-3">
                 <label for="judul" class="form-label">Judul Masalah</label>
@@ -49,7 +49,7 @@
 
             <div class="d-flex gap-2">
                 <button type="submit" class="btn btn-kb-primary px-4">Simpan</button>
-                <a href="{{ route('artikel.index') }}" class="btn btn-kb-gray px-4">Batal</a>
+                <a href="{{ route('artikel-solusi.index') }}" class="btn btn-kb-gray px-4">Batal</a>
             </div>
         </form>
     </div>

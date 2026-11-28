@@ -6,7 +6,7 @@
 <div class="kb-card">
     <div class="d-flex justify-content-between align-items-center mb-4">
         <h2 class="kb-page-title">Pengelolaan Artikel Solusi</h2>
-        <a href="{{ route('artikel.create') }}" class="btn btn-kb-primary">Tambah Artikel</a>
+        <a href="{{ route('artikel-solusi.create') }}" class="btn btn-kb-primary">Tambah Artikel</a>
     </div>
 
     @if (session('success'))
@@ -16,7 +16,7 @@
         </div>
     @endif
 
-    <form action="{{ route('artikel.index') }}" method="GET" class="kb-filter-bar row g-2 mb-4">
+    <form action="{{ route('artikel-solusi.index') }}" method="GET" class="kb-filter-bar row g-2 mb-4">
         <div class="col-md">
             <input
                 type="text"
@@ -51,15 +51,15 @@
                 </tr>
             </thead>
             <tbody>
-                @forelse ($artikels as $row)
+                @forelse ($artikelSolusis as $row)
                 <tr>
                     <td><strong>{{ $row->judul }}</strong></td>
                     <td class="text-center">{{ $row->kategori }}</td>
                     <td>{{ $row->penulis }}</td>
                     <td>{{ $row->deskripsi }}</td>
                     <td class="text-center text-nowrap">
-                        <a href="{{ route('artikel.edit', $row->id) }}" class="btn kb-btn-edit me-1">Edit</a>
-                        <form action="{{ route('artikel.destroy', $row->id) }}" method="POST" class="d-inline" onsubmit="return confirm('Yakin ingin menghapus artikel ini?')">
+                        <a href="{{ route('artikel-solusi.edit', $row->id) }}" class="btn kb-btn-edit me-1">Edit</a>
+                        <form action="{{ route('artikel-solusi.destroy', $row->id) }}" method="POST" class="d-inline" onsubmit="return confirm('Yakin ingin menghapus artikel ini?')">
                             @csrf
                             @method('DELETE')
                             <button type="submit" class="btn kb-btn-delete">Hapus</button>
