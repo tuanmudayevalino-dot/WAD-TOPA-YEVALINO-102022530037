@@ -7,9 +7,21 @@ use Illuminate\Http\Request;
 
 class ArtikelController extends Controller
 {
-    public function index()
+    public function index(Request $request)
     {
-        $artikels = Artikel::latest()->get();
+        $query = Artikel::query();
+
+        if ($request->filled('search')) {
+            $search = trim($request->input('search'));
+            $query->where('judul', 'like', "%{$search}%");
+        }
+
+        if ($request->filled('kategori')) {
+            $query->where('kategori', $request->input('kategori'));
+        }
+
+        $artikels = $query->latest()->get();
+
         return view('artikel.index', compact('artikels'));
     }
 
@@ -20,14 +32,14 @@ class ArtikelController extends Controller
 
     public function store(Request $request)
     {
-        $request->validate([
+        $validated = $request->validate([
             'judul' => 'required|string|max:255',
             'kategori' => 'required|in:Jaringan & Wi-Fi,Hardware,Software',
             'penulis' => 'required|string|max:100',
             'deskripsi' => 'required|string',
         ]);
 
-        Artikel::create($request->all());
+        Artikel::create($validated);
 
         return redirect()->route('artikel.index')
                          ->with('success', 'Artikel Solusi berhasil ditambahkan!');
@@ -45,14 +57,14 @@ class ArtikelController extends Controller
 
     public function update(Request $request, Artikel $artikel)
     {
-        $request->validate([
+        $validated = $request->validate([
             'judul' => 'required|string|max:255',
             'kategori' => 'required|in:Jaringan & Wi-Fi,Hardware,Software',
             'penulis' => 'required|string|max:100',
             'deskripsi' => 'required|string',
         ]);
 
-        $artikel->update($request->all());
+        $artikel->update($validated);
 
         return redirect()->route('artikel.index')
                          ->with('success', 'Artikel Solusi berhasil diperbarui!');
